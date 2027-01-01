@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Third-party notices | Cordoval AI Browser</title>
+  <meta name="description" content="Third-party notices for Cordoval AI Browser: bundled software, models, fonts and development tools.">
+  <link rel="canonical" href="https://browser.cordoval.co.uk/third-party.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cordoval AI Browser">
+  <meta property="og:title" content="Third-party notices | Cordoval AI Browser">
+  <meta property="og:description" content="Third-party notices for Cordoval AI Browser: bundled software, models, fonts and development tools.">
+  <meta property="og:url" content="https://browser.cordoval.co.uk/third-party.html">
+  <meta property="og:image" content="https://browser.cordoval.co.uk/assets/browser-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Third-party notices | Cordoval AI Browser">
+  <meta name="twitter:description" content="Third-party notices for Cordoval AI Browser.">
+  <meta name="twitter:image" content="https://browser.cordoval.co.uk/assets/browser-icon.png">
+  <meta name="theme-color" content="#071433">
+  <link rel="icon" type="image/svg+xml" href="assets/browser-logo.svg">
+  <link rel="apple-touch-icon" href="assets/browser-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Cordoval home">
+        <img src="assets/cordoval.svg" alt="Cordoval logo" width="38" height="38">
+        <span>Cordoval</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#what">What it does</a></li>
+          <li><a href="index.html#developers">For developers</a></li>
+          <li><a href="index.html#downloads">Downloads</a></li>
+          <li><a href="index.html#quick-start">Quick start</a></li>
+          <li><a href="https://github.com/Gitkierenoffical/Cordoval-AI-Browser" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-fx" aria-hidden="true"></div>
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Legal</p>
+        <h1>Third-party notices</h1>
+        <p>Software, models, fonts and development tools used by Cordoval AI Browser.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="card prose-card">
+          <div class="prose">
+            <p>This page is the website version of THIRD_PARTY_NOTICES.txt, which the app shows in Settings. It lists the software, models and fonts bundled with Cordoval AI Browser, plus the main development tools used to build it.</p>
+            <p>Cordoval AI Browser itself is released under the MIT licence. See the <a href="licence.html">licence page</a>.</p>
+
+            <h2>Bundled components</h2>
+
+            <h3>Electron 45.8.3</h3>
+            <ul>
+              <li>Licence: MIT</li>
+              <li>Source: <a href="https://github.com/electron/electron" target="_blank" rel="noopener noreferrer">https://github.com/electron/electron</a></li>
+              <li>Notice: Copyright (c) Electron contributors. Copyright (c) 2013-2020 GitHub Inc.</li>
+              <li>Electron bundles Chromium and Node.js. Their licences are listed in <code>LICENSES.chromium.html</code>, which is shipped with Electron.</li>
+            </ul>
+
+            <h3>sherpa-onnx 2.0.4</h3>
+            <ul>
+              <li>Licence: Apache License 2.0</li>
+              <li>Source: <a href="https://github.com/k2-fsa/sherpa-onnx" target="_blank" rel="noopener noreferrer">https://github.com/k2-fsa/sherpa-onnx</a></li>
+              <li>Used as the speech runtime. Version 2.0.4 does not include espeak-ng.</li>
+            </ul>
+
+            <h3>ONNX Runtime</h3>
+            <ul>
+              <li>Licence: MIT</li>
+              <li>Source: <a href="https://github.com/microsoft/onnxruntime" target="_blank" rel="noopener noreferrer">https://github.com/microsoft/onnxruntime</a></li>
+              <li>Shipped as the library used by sherpa-onnx. It is <code>libonnxruntime.so</code> on Linux and <code>onnxruntime.dll</code> on Windows.</li>
+            </ul>
+
+            <h3>NVIDIA Parakeet TDT 0.6B v2, int8 ONNX export</h3>
+            <ul>
+              <li>Licence: Creative Commons Attribution 4.0</li>
+              <li>Source model: <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2" target="_blank" rel="noopener noreferrer">https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2</a></li>
+              <li>ONNX export: <a href="https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models" target="_blank" rel="noopener noreferrer">https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models</a></li>
+              <li>Attribution: NVIDIA. The export is redistributed under Creative Commons Attribution 4.0.</li>
+              <li>NVIDIA does not endorse this project.</li>
+            </ul>
+
+            <h3>Kokoro 82M multi-language v1.0, full precision</h3>
+            <ul>
+              <li>Licence: Apache License 2.0</li>
+              <li>Source: <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener noreferrer">https://huggingface.co/hexgrad/Kokoro-82M</a></li>
+              <li>Packaged export: <a href="https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models" target="_blank" rel="noopener noreferrer">https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models</a></li>
+              <li>Model file: <code>model.onnx</code> at full precision.</li>
+              <li>The <code>LICENSE</code> file inside the packaged model is Apache 2.0, and the Hugging Face model card lists <code>apache-2.0</code>.</li>
+              <li>Curated British and American English voices are included, with <code>bf_emma</code> as the default.</li>
+              <li>Lexicons shipped from the archive: <code>lexicon-gb-en.txt</code> and <code>lexicon-us-en.txt</code>.</li>
+              <li>The <code>espeak-ng-data</code> folder, dictionary folders and Chinese language files from that archive are not included.</li>
+            </ul>
+
+            <h3>English text normalisation rules</h3>
+            <ul>
+              <li>Licence: Apache License 2.0</li>
+              <li>Source: <a href="https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models" target="_blank" rel="noopener noreferrer">https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models</a></li>
+              <li>File: <code>english-tn/english_tn.fst</code></li>
+              <li>The <code>LICENSE</code> in the <code>english-tn</code> archive is Apache 2.0.</li>
+            </ul>
+
+            <h3>Outfit font</h3>
+            <ul>
+              <li>Licence: SIL Open Font License 1.1</li>
+              <li>Copyright 2021 The Outfit Project Authors</li>
+              <li>Licence file: <a href="assets/fonts-OFL.txt">assets/fonts-OFL.txt</a></li>
+            </ul>
+
+            <h3>Native voice helper</h3>
+            <ul>
+              <li>Licence: MIT, as part of this project</li>
+              <li>File: <code>native/voice-helper.cpp</code></li>
+              <li>It links to the sherpa-onnx C API.</li>
+            </ul>
+
+            <h2>Development and build tools</h2>
+            <p>These tools are used to develop and build the app. They are not bundled in the app. Versions below are the ones installed from the repository's <code>package.json</code> when this file was written.</p>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Tool</th>
+                    <th scope="col">Version</th>
+                    <th scope="col">Licence</th>
+                    <th scope="col">Source</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>electron-builder</td>
+                    <td>26.18.0</td>
+                    <td>MIT</td>
+                    <td><a href="https://github.com/electron-userland/electron-builder" target="_blank" rel="noopener noreferrer">https://github.com/electron-userland/electron-builder</a></td>
+                  </tr>
+                  <tr>
+                    <td>esbuild</td>
+                    <td>0.27.7</td>
+                    <td>MIT</td>
+                    <td><a href="https://github.com/evanw/esbuild" target="_blank" rel="noopener noreferrer">https://github.com/evanw/esbuild</a></td>
+                  </tr>
+                  <tr>
+                    <td>typescript</td>
+                    <td>5.9.3</td>
+                    <td>Apache License 2.0</td>
+                    <td><a href="https://github.com/microsoft/TypeScript" target="_blank" rel="noopener noreferrer">https://github.com/microsoft/TypeScript</a></td>
+                  </tr>
+                  <tr>
+                    <td>vitest</td>
+                    <td>3.2.7</td>
+                    <td>MIT</td>
+                    <td><a href="https://github.com/vitest-dev/vitest" target="_blank" rel="noopener noreferrer">https://github.com/vitest-dev/vitest</a></td>
+                  </tr>
+                  <tr>
+                    <td>@playwright/test</td>
+                    <td>1.66.1</td>
+                    <td>Apache License 2.0</td>
+                    <td><a href="https://github.com/microsoft/playwright" target="_blank" rel="noopener noreferrer">https://github.com/microsoft/playwright</a></td>
+                  </tr>
+                  <tr>
+                    <td>@electron/fuses</td>
+                    <td>1.8.0</td>
+                    <td>MIT</td>
+                    <td><a href="https://github.com/electron/fuses" target="_blank" rel="noopener noreferrer">https://github.com/electron/fuses</a></td>
+                  </tr>
+                  <tr>
+                    <td>@types/node</td>
+                    <td>26.6.12</td>
+                    <td>MIT</td>
+                    <td><a href="https://github.com/DefinitelyTyped/DefinitelyTyped" target="_blank" rel="noopener noreferrer">https://github.com/DefinitelyTyped/DefinitelyTyped</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>Electron 45.8.3 is also a development dependency, and it is bundled in the app as described above.</p>
+
+            <h2>GPL and other components</h2>
+            <p>No GPL components are included. espeak-ng is not included. Piper phonemizer is not included.</p>
+
+            <p class="legal-meta">See also the <a href="licence.html">licence page</a> and the <a href="disclaimer.html">disclaimer</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="index.html" aria-label="Cordoval home">
+            <img src="assets/cordoval.svg" alt="Cordoval logo" width="38" height="38">
+            <span>Cordoval</span>
+          </a>
+          <p class="footer-about">Cordoval, an independent software brand by Kieren Day.</p>
+          <p class="footer-about">Built by Kieren Day. Independent software brand, UK.</p>
+          <p class="footer-about">Contact: <a href="mailto:management@cordoval.co.uk">management@cordoval.co.uk</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Sites</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.cordoval.co.uk" target="_blank" rel="noopener noreferrer">www.cordoval.co.uk</a></li>
+            <li><a href="https://code.cordoval.co.uk" target="_blank" rel="noopener noreferrer">code.cordoval.co.uk</a></li>
+            <li><a href="https://cofounder.cordoval.co.uk" target="_blank" rel="noopener noreferrer">cofounder.cordoval.co.uk</a></li>
+            <li><a href="https://labs.cordoval.co.uk" target="_blank" rel="noopener noreferrer">labs.cordoval.co.uk</a></li>
+            <li><a href="https://media.cordoval.co.uk" target="_blank" rel="noopener noreferrer">media.cordoval.co.uk</a></li>
+            <li><a href="https://book.cordoval.co.uk" target="_blank" rel="noopener noreferrer">book.cordoval.co.uk</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Legal</h2>
+          <ul class="footer-links">
+            <li><a href="licence.html">Licence</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="third-party.html">Third-party notices</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kieren Day. Cordoval is an independent software brand.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
